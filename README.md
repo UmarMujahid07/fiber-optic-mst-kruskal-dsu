@@ -281,33 +281,33 @@ The naive DFS/BFS approach performs additional traversal work for candidate edge
 
 ## Experimental Results
 
-The benchmark module generates four visualizations to evaluate algorithm behavior.
+The benchmark module generates four visualizations to evaluate algorithm performance across sparse and dense graphs.
 
 ### 1. Sparse Graph Runtime
 
 Execution time comparison for sparse graphs with relatively few edges.
 
-![Sparse Graph Runtime](results/runtime_sparse.png)
+![Sparse Graph Runtime](./results/runtime_sparse.png)
 
 ### 2. Dense Graph Runtime
 
 Execution time comparison for dense graphs with a significantly larger number of edges.
 
-![Dense Graph Runtime](results/runtime_dense.png)
+![Dense Graph Runtime](./results/runtime_dense.png)
 
 ### 3. Theoretical Complexity Comparison
 
 Comparison of empirical performance trends against theoretical complexity growth.
 
-![Theoretical Complexity Comparison](results/theoretical_comparison.png)
+![Theoretical Complexity Comparison](./results/theoretical_comparison.png)
 
 ### 4. Operation Counts
 
 Comparison of algorithm-specific operation counters, including edge examinations, heap pops, DSU operations, and traversal visits.
 
-![Operation Counts](results/operation_counts.png)
+![Operation Counts](./results/operation_counts.png)
 
-Additional experimental data is stored in:
+### Additional Benchmark Data
 
 - `results/empirical_results.csv`
 - `results/validation_results.csv`
