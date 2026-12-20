@@ -390,61 +390,61 @@ The following screenshots document the implementation, testing, algorithm compar
 
 ### Test 1 — Algorithm Correctness Validation
 
-![Algorithm Correctness Validation](screenshots/test1-validation.png)
+![Algorithm Correctness Validation](./screenshots/test1-validation.png)
 
 ### Test 2 — Edge-Case Testing
 
 **Average Case**
 
-![Average Case](screenshots/test2-average.png)
+![Average Case](./screenshots/test2-average.png)
 
 **Best Case**
 
-![Best Case](screenshots/test2-best.png)
+![Best Case](./screenshots/test2-best.png)
 
 **Disconnected Graph**
 
-![Disconnected Graph](screenshots/test2-disconnected.png)
+![Disconnected Graph](./screenshots/test2-disconnected.png)
 
 **Empty Graph**
 
-![Empty Graph](screenshots/test2-empty.png)
+![Empty Graph](./screenshots/test2-empty.png)
 
 **Maximum Small Graph**
 
-![Maximum Small Graph](screenshots/test2-maximum.png)
+![Maximum Small Graph](./screenshots/test2-maximum.png)
 
 **Parallel Edges**
 
-![Parallel Edges](screenshots/test2-parallel.png)
+![Parallel Edges](./screenshots/test2-parallel.png)
 
 **Single Vertex**
 
-![Single Vertex](screenshots/test2-single.png)
+![Single Vertex](./screenshots/test2-single.png)
 
 **Worst Case**
 
-![Worst Case](screenshots/test2-worst.png)
+![Worst Case](./screenshots/test2-worst.png)
 
 ### Test 3 — Available Command-Line Options
 
-![Available Commands](screenshots/test3-commands.png)
+![Available Commands](./screenshots/test3-commands.png)
 
 ### Test 4 — Performance Benchmarking
 
-![Performance Benchmarking](screenshots/test4-benchmark.png)
+![Performance Benchmarking](./screenshots/test4-benchmark.png)
 
 ### Test 5A — Algorithm Comparison Using JSON
 
-![JSON Comparison 1](screenshots/test5a-json-1.png)
+![JSON Comparison 1](./screenshots/test5a-json-1.png)
 
-![JSON Comparison 2](screenshots/test5a-json-2.png)
+![JSON Comparison 2](./screenshots/test5a-json-2.png)
 
 ### Test 5B — Algorithm Comparison Using CSV
 
-![CSV Comparison 1](screenshots/test5b-csv-1.png)
+![CSV Comparison 1](./screenshots/test5b-csv-1.png)
 
-![CSV Comparison 2](screenshots/test5b-csv-2.png)
+![CSV Comparison 2](./screenshots/test5b-csv-2.png)
 
 ## Project Report
 
