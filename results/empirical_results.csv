@@ -1,0 +1,29 @@
+n,regime,m,algorithm,runtime_seconds,comparisons,find_ops,union_ops,dfs_visits,status
+100,sparse,300,Kruskal + DSU,0.001458899991121143,231,845,231,0,measured
+100,sparse,300,Prim + Min-Heap,0.0014403999666683376,301,0,0,0,measured
+100,sparse,300,Naive DFS/BFS Kruskal,0.016090799996163696,231,0,0,7562,measured
+100,dense,1732,Kruskal + DSU,0.0043070000247098505,204,748,204,0,measured
+100,dense,1732,Prim + Min-Heap,0.009114299959037453,1733,0,0,0,measured
+100,dense,1732,Naive DFS/BFS Kruskal,0.012131399998907,204,0,0,6495,measured
+500,sparse,1500,Kruskal + DSU,0.006578000029549003,1289,4883,1289,0,measured
+500,sparse,1500,Prim + Min-Heap,0.009575299976859242,1501,0,0,0,measured
+500,sparse,1500,Naive DFS/BFS Kruskal,0.2775611999677494,1289,0,0,222583,measured
+500,dense,43662,Kruskal + DSU,0.048346700030379,1568,5973,1568,0,measured
+500,dense,43662,Prim + Min-Heap,0.12381070002447814,43663,0,0,0,measured
+1000,sparse,3000,Kruskal + DSU,0.005445900023914874,2533,9711,2533,0,measured
+1000,sparse,3000,Prim + Min-Heap,0.007029600034002215,3001,0,0,0,measured
+1000,sparse,3000,Naive DFS/BFS Kruskal,0.5314951000036672,2533,0,0,861093,measured
+1000,dense,174825,Kruskal + DSU,0.376501000020653,4730,18427,4730,0,measured
+1000,dense,174825,Prim + Min-Heap,1.0959904000046663,174826,0,0,0,measured
+2500,sparse,7500,Kruskal + DSU,0.016306900011841208,7070,27063,7070,0,measured
+2500,sparse,7500,Prim + Min-Heap,0.017901099985465407,7501,0,0,0,measured
+2500,sparse,7500,Naive DFS/BFS Kruskal,,,,,,skipped_runtime_safety_cap
+2500,dense,quadratic,Kruskal + DSU / Prim + Min-Heap,,,,,,skipped_memory_safety_cap
+5000,sparse,15000,Kruskal + DSU,0.057328499970026314,13873,53169,13873,0,measured
+5000,sparse,15000,Prim + Min-Heap,0.08168010000372306,15001,0,0,0,measured
+5000,sparse,15000,Naive DFS/BFS Kruskal,,,,,,skipped_runtime_safety_cap
+5000,dense,quadratic,Kruskal + DSU / Prim + Min-Heap,,,,,,skipped_memory_safety_cap
+10000,sparse,30000,Kruskal + DSU,0.09066210000310093,29778,114436,29778,0,measured
+10000,sparse,30000,Prim + Min-Heap,0.12738019996322691,30001,0,0,0,measured
+10000,sparse,30000,Naive DFS/BFS Kruskal,,,,,,skipped_runtime_safety_cap
+10000,dense,quadratic,Kruskal + DSU / Prim + Min-Heap,,,,,,skipped_memory_safety_cap

@@ -1,0 +1,7 @@
+case,vertices,edges,oracle,kruskal,prim,pass
+1,0,0,0.0,0,0,True
+2,1,0,0.0,0,0,True
+3,3,3,6.0,6,6,True
+4,4,5,6.0,6,6,True
+5,5,2,3.0,3,3,True
+6,3,4,5.0,5,5,True
