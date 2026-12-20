@@ -1,11 +1,4 @@
-# CS332 CCP: Minimum-Cost Fiber-Optic Network Planning
-
-**Course:** CS332 — Design & Analysis of Algorithms  
-**Semester:** Fall 2026  
-**Instructor:** Dr. Saman Riaz  
-**Student:** Muhammad Umar  
-**Registration ID:** F2024SE001
-**Due:** 29 December 2026
+# CCP: Minimum-Cost Fiber-Optic Network Planning
 
 ## Project structure
 
@@ -80,21 +73,3 @@ Sparse graphs are measured at V = 100, 500, 1,000, 2,500, 5,000, and 10,000. The
 
 `comparisons` means edge examinations for Kruskal and heap pops for Prim; these are algorithm-specific counters, not directly equivalent primitive CPU instructions. DSU `find_ops` and `union_ops` and naive traversal `dfs_visits` are separately reported.
 
-## Submission checklist
-
-- [ ] Replace the registration-ID field in the report with the official ID.
-- [ ] Run validation and benchmark commands on the submission computer.
-- [ ] Capture genuine VS Code/terminal screenshots and save them in `screenshots/`.
-- [ ] Review the generated CSV and plots; use actual run results in the report.
-- [ ] Ensure the PDF report is no more than five pages, excluding screenshots and graphs.
-- [ ] Zip this entire folder and upload the ZIP and report to the assignment portal.
-
-## Screenshot instructions
-
-Save genuine screenshots of:
-1. `python main.py --validate` showing all PASS results.
-2. `python main.py --file data/sample_graph.json --compare` showing selected edges and costs.
-3. `python main.py --benchmark` showing benchmark output and generated files.
-4. The plots opened from the `results/` folder.
-
-Do not fabricate or edit terminal output to imply a run that did not occur.
